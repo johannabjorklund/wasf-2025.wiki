@@ -1,5 +1,6 @@
 # Welcome to the wiki for Wallenberg Advanced Scientific Forum 2025!
-  
+  [Forum website](https://wasp-sweden.org/wallenberg-advanced-scientific-forum-2025/)
+
 This space is for sharing ideas, notes, and resources during our stay.  
 
 ---
