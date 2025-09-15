@@ -1,6 +1,8 @@
-# Gustav Henter
+# Konrad Tollmar
 
 ## 📖 About Me
+Research Director, EA  
+ 
 Short introduction (background, research interests, Dagstuhl goals).
 
 ---

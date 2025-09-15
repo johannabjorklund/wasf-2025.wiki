@@ -12,6 +12,4 @@ This space is for sharing ideas, notes, and resources during our stay.
 
 
 ## 👥 Participants
-- [[Gustav Henter]]
-- [[Jonas Unger]]
-- [[Johanna Björklund]]
+[[Participants]]

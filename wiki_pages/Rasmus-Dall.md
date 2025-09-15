@@ -1,6 +1,8 @@
-# Johanna Björklund
+# Rasmus Dall
 
 ## 📖 About Me
+Senior Applied Research Scientist, Spotify  
+ 
 Short introduction (background, research interests, Dagstuhl goals).
 
 ---
