@@ -3,7 +3,7 @@
 ## 📖 About Me
 PhD student / Speech technologist, KTH Royal Institute of Technology / MTM Swedish Agency for Accessible Media  
  
-Short introduction (background, research interests, Dagstuhl goals).
+Short introduction (background, research interests).
 
 ---
 

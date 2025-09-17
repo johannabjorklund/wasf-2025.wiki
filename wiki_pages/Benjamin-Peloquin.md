@@ -3,7 +3,7 @@
 ## 📖 About Me
 Sr. Staff AI Data Scientist, Meta (FAIR)  
  
-Short introduction (background, research interests, Dagstuhl goals).
+Short introduction (background, research interests).
 
 ---
 

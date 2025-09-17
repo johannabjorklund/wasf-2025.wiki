@@ -3,7 +3,7 @@
 ## 📖 About Me
 Postdoctoral Researcher, Allen Institute for AI, University of Washington  
  
-Short introduction (background, research interests, Dagstuhl goals).
+Short introduction (background, research interests).
 
 ---
 

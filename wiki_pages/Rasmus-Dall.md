@@ -3,7 +3,7 @@
 ## 📖 About Me
 Senior Applied Research Scientist, Spotify  
  
-Short introduction (background, research interests, Dagstuhl goals).
+Short introduction (background, research interests).
 
 ---
 

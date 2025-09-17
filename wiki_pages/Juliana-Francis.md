@@ -3,7 +3,7 @@
 ## 📖 About Me
 PhD Student, Juliana Francis  
  
-Short introduction (background, research interests, Dagstuhl goals).
+Short introduction (background, research interests).
 
 ---
 

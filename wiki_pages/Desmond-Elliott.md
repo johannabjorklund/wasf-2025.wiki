@@ -3,7 +3,7 @@
 ## 📖 About Me
 Associate Professor, University of Copenhagen  
  
-Short introduction (background, research interests, Dagstuhl goals).
+Short introduction (background, research interests).
 
 ---
 

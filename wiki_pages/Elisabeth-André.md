@@ -3,7 +3,7 @@
 ## 📖 About Me
 Chair Human-Centered Artificial Intelligence, University of Augsburg  
  
-Short introduction (background, research interests, Dagstuhl goals).
+Short introduction (background, research interests).
 
 ---
 

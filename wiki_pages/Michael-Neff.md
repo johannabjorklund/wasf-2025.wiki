@@ -3,7 +3,7 @@
 ## 📖 About Me
 Professor, University of California, Davis  
  
-Short introduction (background, research interests, Dagstuhl goals).
+Short introduction (background, research interests).
 
 ---
 

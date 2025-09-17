@@ -3,7 +3,7 @@
 ## 📖 About Me
 Assistant Professor, Simon Fraser University  
  
-Short introduction (background, research interests, Dagstuhl goals).
+Short introduction (background, research interests).
 
 ---
 

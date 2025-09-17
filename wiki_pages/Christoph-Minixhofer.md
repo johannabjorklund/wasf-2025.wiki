@@ -3,7 +3,7 @@
 ## 📖 About Me
 PhD Student, University of Edinburgh  
  
-Short introduction (background, research interests, Dagstuhl goals).
+Short introduction (background, research interests).
 
 ---
 

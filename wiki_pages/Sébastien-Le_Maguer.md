@@ -3,7 +3,7 @@
 ## 📖 About Me
 Postdoctoral Researcher, University of Helsinki  
  
-Short introduction (background, research interests, Dagstuhl goals).
+Short introduction (background, research interests).
 
 ---
 

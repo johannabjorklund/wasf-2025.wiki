@@ -3,7 +3,7 @@
 ## 📖 About Me
 Director of Research CNRS, CNRS - ISIR, Sorbonne Université  
  
-Short introduction (background, research interests, Dagstuhl goals).
+Short introduction (background, research interests).
 
 ---
 

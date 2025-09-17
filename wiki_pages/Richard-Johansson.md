@@ -3,7 +3,7 @@
 ## 📖 About Me
 Professor, Chalmers | University of Gothenburg  
  
-Short introduction (background, research interests, Dagstuhl goals).
+Short introduction (background, research interests).
 
 ---
 

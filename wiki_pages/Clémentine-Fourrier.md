@@ -3,7 +3,7 @@
 ## 📖 About Me
 Head of evaluations, Hugging Face  
  
-Short introduction (background, research interests, Dagstuhl goals).
+Short introduction (background, research interests).
 
 ---
 

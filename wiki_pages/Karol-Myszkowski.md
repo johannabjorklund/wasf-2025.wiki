@@ -3,7 +3,7 @@
 ## 📖 About Me
 Prof., MPI Informatik  
  
-Short introduction (background, research interests, Dagstuhl goals).
+Short introduction (background, research interests).
 
 ---
 

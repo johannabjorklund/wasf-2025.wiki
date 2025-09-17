@@ -3,7 +3,7 @@
 ## 📖 About Me
 Professor, Uppsala University  
  
-Short introduction (background, research interests, Dagstuhl goals).
+Short introduction (background, research interests).
 
 ---
 

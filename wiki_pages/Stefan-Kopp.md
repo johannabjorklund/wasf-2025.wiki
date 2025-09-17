@@ -3,7 +3,7 @@
 ## 📖 About Me
 Prof. Dr., Bielefeld University, CITEC  
  
-Short introduction (background, research interests, Dagstuhl goals).
+Short introduction (background, research interests).
 
 ---
 

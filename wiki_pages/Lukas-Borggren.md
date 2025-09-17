@@ -3,7 +3,7 @@
 ## 📖 About Me
 Industrial PhD Student, Bonnier News / Linköping University  
  
-Short introduction (background, research interests, Dagstuhl goals).
+Short introduction (background, research interests).
 
 ---
 

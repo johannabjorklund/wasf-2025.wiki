@@ -3,7 +3,7 @@
 ## 📖 About Me
 Dr, Associate Professor, University of Amsterdam  
  
-Short introduction (background, research interests, Dagstuhl goals).
+Short introduction (background, research interests).
 
 ---
 

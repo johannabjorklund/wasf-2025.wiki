@@ -3,7 +3,7 @@
 ## 📖 About Me
 Ph.D. Student, Linkoping University  
  
-Short introduction (background, research interests, Dagstuhl goals).
+Short introduction (background, research interests).
 
 ---
 

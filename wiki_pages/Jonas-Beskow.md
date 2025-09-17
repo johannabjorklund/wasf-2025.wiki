@@ -3,7 +3,7 @@
 ## 📖 About Me
 Professor, KTH Speech, Music and Hearing  
  
-Short introduction (background, research interests, Dagstuhl goals).
+Short introduction (background, research interests).
 
 ---
 

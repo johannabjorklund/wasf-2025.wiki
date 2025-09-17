@@ -3,7 +3,7 @@
 ## 📖 About Me
 PhD, Chalmers University of Technology  
  
-Short introduction (background, research interests, Dagstuhl goals).
+Short introduction (background, research interests).
 
 ---
 

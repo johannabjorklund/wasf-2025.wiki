@@ -3,7 +3,7 @@
 ## 📖 About Me
 WASP Ph.D. student, Umeå University  
  
-Short introduction (background, research interests, Dagstuhl goals).
+Short introduction (background, research interests).
 
 ---
 
